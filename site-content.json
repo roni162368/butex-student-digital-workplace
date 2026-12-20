@@ -1,0 +1,24 @@
+{
+  "heroSubtitle": "A digital platform that makes academic tasks easier, faster, and more convenient for BUTEX students.",
+  "campusTitle": "Our Campus, Our Identity",
+  "campusProfile": "Bangladesh University of Textiles (BUTEX) is a specialized public university located in Tejgaon, Dhaka, Bangladesh. Established in 1921 as a weaving school, it has evolved into the country’s only public university exclusively dedicated to textile education, research, and technological development. In 2010, it officially became a university through an Act of Parliament. BUTEX offers specialized education in various fields, including yarn engineering, fabric engineering, wet process engineering, apparel engineering, textile machinery, and textile management. Through theoretical knowledge, practical laboratory sessions, industrial exposure, and research opportunities, the university prepares skilled professionals for the textile and apparel industries. As Bangladesh’s textile and garment sector plays a vital role in the national economy, BUTEX contributes by developing qualified engineers, researchers, and industry professionals. The university also encourages innovation in modern textile technologies, sustainable manufacturing, automation, and advanced materials. Beyond academics, BUTEX provides opportunities for students to develop leadership, communication, teamwork, and professional skills through various extracurricular and academic activities. It continues to contribute to the advancement of textile education and industrial development in Bangladesh.",
+  "campusImages": [
+    {
+      "image": "assets/campus-000.png",
+      "caption": "Academic Building",
+      "credit": ""
+    },
+    {
+      "image": "assets/campus-001.png",
+      "caption": "Campus Grounds",
+      "credit": ""
+    },
+    {
+      "image": "assets/campus-002.png",
+      "caption": "Campus Life",
+      "credit": ""
+    }
+  ],
+  "whatsappUrl": "https://wa.me/Mahadi_Hasan_Roni_2006?s=t",
+  "officialButexUrl": "https://share.google/MdC6pAD49chWpIgB7"
+}
